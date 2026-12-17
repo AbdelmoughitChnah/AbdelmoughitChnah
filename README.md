@@ -10,6 +10,7 @@ I enjoy building practical applications, working with databases and exploring ho
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
+| [Secure Task API](https://github.com/AbdelmoughitChnah/Secure-Task-API) | Educational, AI-assisted REST API starter with JWT and task ownership; testing pending. | Java, Spring Boot, Spring Security |
 | [MediConnect](https://github.com/AbdelmoughitChnah/mediConnect) | Healthcare workflow prototype with appointments, messaging and AI integration. [Demo](https://medi-connect-three-kappa.vercel.app/) | Python, Flask, PostgreSQL |
 | [EcomManager](https://github.com/AbdelmoughitChnah/ecommanager) | E-commerce dashboard exploring store and email integrations. | Next.js, React, Supabase |
 | [Stock Management](https://github.com/AbdelmoughitChnah/gestion_stock) | Inventory management, stock movements, reports and user roles. | PHP, MySQL |
