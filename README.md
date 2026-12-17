@@ -2,7 +2,7 @@
 
 **Software Developer | Cybersecurity Student**
 
-Based in Marrakech, Morocco. I'm in my final year of university and interested in junior software engineering and cybersecurity opportunities, including PFE internships.
+Based in Marrakech, Morocco. I'm interested in junior software engineering and cybersecurity.
 
 I enjoy building practical applications, working with databases and exploring how software can be designed with security in mind.
 
